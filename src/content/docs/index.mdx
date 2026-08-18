@@ -1,0 +1,36 @@
+---
+title: Club Documentation
+description: Get started with Club's all-in-one project management platform.
+template: splash
+hero:
+  tagline: Open Source All-in-One Project Management Platform
+  image:
+    file: ../../assets/club-logo-bw.svg
+  actions:
+    - text: Get Started
+      link: /getting-started/introduction-club/
+      icon: right-arrow
+      variant: primary
+    - text: Back to Club
+      link: https://opensrcs.org/
+      icon: external
+      attrs:
+        target: _blank
+        rel: noopener noreferrer
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## Get to know Club
+
+<CardGrid stagger>
+	<Card title="Join the Community" icon="rocket">
+		Join our community at <a href="https://opensrcs.org" target="_blank" rel="noopener noreferrer">opensrcs.org</a> to see how others are using the platform, get support and share your own experiences.
+	</Card>
+	<Card title="Read the docs" icon="open-book">
+		Learn more about Club in the [Club Docs](/getting-started/introduction-club).
+	</Card>
+	<Card title="Give Club a star!" icon="github">
+		Give us a star on <a href="https://github.com/opensrcs/club" target="_blank" rel="noopener noreferrer">GitHub</a> -- our team appreciates it!
+	</Card>
+</CardGrid>
